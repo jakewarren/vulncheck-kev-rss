@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Vulncheck KEV</title>
+    <link>https://vulncheck.com/browse/kev</link>
+    <description>Newly added vulnerabilities to the VulnCheck KEV database</description>
+    <managingEditor> (Data courtesy of VulnCheck)</managingEditor>
+    <pubDate>Sat, 19 Dec 2026 12:08:20 +0000</pubDate>
+    <item>
+      <title>[vulncheck] CVE-2021-21345 - netapp oncommand_insight Improper Control of Generation of Code</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2021-21345</link>
+      <description>XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attacker who has sufficient rights to execute commands of the host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream&#39;s security framework with a whitelist limited to the minimal required types. If you rely on XStream&#39;s default blacklist of the Security Framework, you will have to use at least version 1.4.16.&lt;br&gt;&lt;br&gt;Vendor: netapp&lt;br&gt;Product: oncommand_insight&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-21345&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-21345&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2024-27096 - glpi-project GLPI Improper Neutralization of Special Elements used in an SQL Command</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2024-27096</link>
+      <description>GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing. An authenticated user can exploit a SQL injection vulnerability in the search engine to extract data from the database. This issue has been patched in version 10.0.13.&lt;br&gt;&lt;br&gt;Vendor: glpi-project&lt;br&gt;Product: GLPI&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2024-27096&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2024-27096&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2026-55229 - thecodingmachine gotenberg Server-Side Request Forgery</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-55229</link>
+      <description>Gotenberg is a Docker-powered stateless API for PDF files. Prior to 8.34.0, Gotenberg&#39;s /forms/libreoffice/convert endpoint allows a specially crafted document to cause LibreOffice to automatically retrieve external HTTP(S) resources and local file resources during document conversion, enabling blind SSRF and limited local file disclosure via linked image resource loading. This issue is fixed in version 8.34.0.&lt;br&gt;&lt;br&gt;Vendor: thecodingmachine&lt;br&gt;Product: gotenberg&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2026-55229&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2026-55229&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2021-21351 - netapp oncommand_insight Unrestricted Upload of File with Dangerous Type</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2021-21351</link>
+      <description>XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream&#39;s security framework with a whitelist limited to the minimal required types. If you rely on XStream&#39;s default blacklist of the Security Framework, you will have to use at least version 1.4.16.&lt;br&gt;&lt;br&gt;Vendor: netapp&lt;br&gt;Product: oncommand_insight&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-21351&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-21351&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2021-39141 - XStream XStream Unrestricted Upload of File with Dangerous Type</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2021-39141</link>
+      <description>XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream&#39;s security framework with a whitelist limited to the minimal required types. XStream 1.4.18 uses no longer a blacklist by default, since it cannot be secured for general purpose.&lt;br&gt;&lt;br&gt;Vendor: XStream&lt;br&gt;Product: XStream&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-39141&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-39141&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2021-39146 - XStream XStream Unrestricted Upload of File with Dangerous Type</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2021-39146</link>
+      <description>XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the recommendation to setup XStream&#39;s security framework with a whitelist limited to the minimal required types. XStream 1.4.18 uses no longer a blacklist by default, since it cannot be secured for general purpose.&lt;br&gt;&lt;br&gt;Vendor: XStream&lt;br&gt;Product: XStream&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-39146&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2021-39146&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2026-110631 -   Initialization of a Resource with an Insecure Default</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-110631</link>
+      <description>Komodo through 2.3.4 contains an authentication bypass vulnerability in the Periphery agent that allows unauthenticated attackers to connect as a trusted Core because empty core_public_keys and passkeys lists fail open by default. Attackers reaching port 8120 can present any generated keypair to issue Periphery API requests, including terminal sessions and container operations, executing commands on managed hosts typically as root.&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2026-110631&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2026-110631&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2025-53607</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-53607</link>
+      <description>VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2025-53607&amp;date=2026-12-19&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2025-53607&amp;date=2026-12-19&lt;/a&gt;&lt;/ul&gt;VulnCheck XDB Entries:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://vulncheck.com/xdb/5a4b52623ebe&#39;&gt;https://vulncheck.com/xdb/5a4b52623ebe&lt;/a&gt; - &lt;a href=&#39;https://github.com/phor3nsic/CVE-2025-53607&#39;&gt;https://github.com/phor3nsic/CVE-2025-53607&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2018-15957 - Adobe ColdFusion Deserialization of Untrusted Data</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2018-15957</link>
+      <description>Adobe ColdFusion versions July 12 release (2018.0.0.310739), Update 6 and earlier, and Update 14 and earlier have a deserialization of untrusted data vulnerability. Successful exploitation could lead to arbitrary code execution.&lt;br&gt;&lt;br&gt;Vendor: Adobe&lt;br&gt;Product: ColdFusion&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2018-15957&amp;date=2026-12-18&#39;&gt;https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2018-15957&amp;date=2026-12-18&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vulncheck] CVE-2026-132058 - perfex perfex_crm Deserialization of Untrusted Data</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132058</link>
+      <description>Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin (&#34;remember me&#34;) cookie is passed to PHP&#39;s unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to Remote Code Execution.&#xA;&#xA;&#xA;&#xA;&#xA;The issue was fixed in 3.4.1. The vendor recommends upgrading to the latest release, 3.4.2, which includes other fixes as well.&lt;br&gt;&lt;br&gt;Vendor: perfex&lt;br&gt;Product: perfex_crm&lt;br&gt;&lt;br&gt;VulnCheck Reported Exploitation Citations:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&#39;https://www.cve.org/CVERecord?id=CVE-2026-132058&#39;&gt;https://www.cve.org/CVERecord?id=CVE-2026-132058&lt;/a&gt;&lt;/ul&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
